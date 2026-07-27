@@ -1,0 +1,6 @@
+/**
+ * Sacanner
+ */
+public record Sacanner() {
+
+}
